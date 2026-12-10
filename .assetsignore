@@ -1,0 +1,6 @@
+wrangler.jsonc
+.assetsignore
+LISEZMOI.txt
+.git
+node_modules
+.gitignore
