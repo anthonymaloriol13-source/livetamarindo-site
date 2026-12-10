@@ -235,7 +235,7 @@ footer .cp{font-size:14px;color:var(--soft);margin-top:22px}
     <button type="button" data-f="rent" aria-pressed="false" data-fr="À louer" data-en="For rent">En alquiler</button>
   </div>
   <div class="sf" id="sf" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:-14px 0 30px">
-    <select id="fk" aria-label="Type"><option value="">Tipo de propiedad</option><option value="house">Casas / villas</option><option value="condo">Condominios / apartamentos</option><option value="lot">Terrenos / fincas</option><option value="invest">Inversión / comercio</option></select><select id="fz" aria-label="Zone"><option value="">Zona</option><option value="tam">Tamarindo y alrededores</option><option value="north">Potrero, Flamingo, Coco</option><option value="inland">Playa Lagarto, Santa Cruz, interior</option><option value="other">Otras regiones</option></select><select id="fp" aria-label="Price"><option value="">Precio máx.</option><option value="100000">≤ $100 000</option><option value="250000">≤ $250 000</option><option value="500000">≤ $500 000</option><option value="1000000">≤ $1 000 000</option><option value="3000000">≤ $3 000 000</option></select><select id="fb" aria-label="Beds"><option value="">Hab. mín.</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option><option value="5">5+</option></select><button type="button" id="fr" class="pill line" style="padding:12px 20px">Restablecer</button>
+    <select id="fk" aria-label="Type"><option value="">Tipo de propiedad</option><option value="house">Casas / villas</option><option value="condo">Condominios / apartamentos</option><option value="lot">Terrenos / fincas</option><option value="invest">Inversión / comercio</option></select><select id="fz" aria-label="Zone"><option value="">Ciudad / zona</option><option value="Villareal">Villareal (17)</option><option value="Tamarindo">Tamarindo (15)</option><option value="Paquera / Turrubares / Heredia">Paquera / Turrubares / Heredia (9)</option><option value="Santa Cruz / Nicoya / Playa Grande">Santa Cruz / Nicoya / Playa Grande (8)</option><option value="San José de Pinilla / Avellanas">San José de Pinilla / Avellanas (8)</option><option value="Playa Lagarto">Playa Lagarto (7)</option><option value="Guanacaste">Guanacaste (6)</option><option value="Flamingo / Conchal">Flamingo / Conchal (4)</option><option value="Loma Verde">Loma Verde (2)</option><option value="Playas del Coco">Playas del Coco (2)</option><option value="Potrero">Potrero (2)</option></select><select id="fp" aria-label="Price"><option value="">Precio máx.</option><option value="100000">≤ $100 000</option><option value="250000">≤ $250 000</option><option value="500000">≤ $500 000</option><option value="1000000">≤ $1 000 000</option><option value="3000000">≤ $3 000 000</option></select><select id="fb" aria-label="Beds"><option value="">Hab. mín.</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option><option value="5">5+</option></select><select id="fa" aria-label="Baths"><option value="">Baños mín.</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option></select><select id="fs" aria-label="Sort"><option value="">Ordenar</option><option value="pa">Precio: menor a mayor</option><option value="pd">Precio: mayor a menor</option></select><button type="button" id="fr" class="pill line" style="padding:12px 20px">Restablecer</button>
   </div>
   <p id="fc" style="text-align:center;font:500 13px var(--sans);letter-spacing:.08em;margin:-12px 0 22px">80 propiedad(es)</p>
   <div class="cards" id="grid">
@@ -718,7 +718,8 @@ footer .cp{font-size:14px;color:var(--soft);margin-top:22px}
   function num(n,l){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,l==='en'?',':'\u202f')}
   function tagTxt(t,l){return t==='sale'?(l==='fr'?'À vendre':l==='es'?'En venta':'For sale'):(l==='fr'?'À louer':l==='es'?'En alquiler':'For rent')}
 
-  var SF={k:'',z:'',p:'',b:''};
+  var SF={k:'',z:'',p:'',b:'',a:'',s:''};
+  function city(l){l=(l||'').toLowerCase(); var M=[[/pinilla|avellanas/,'San José de Pinilla / Avellanas'],[/villareal|villa real|margarita|linderos/,'Villareal'],[/loma verde|santa rosa|san pablo/,'Loma Verde'],[/tamarindo|garita|langosta/,'Tamarindo'],[/lagarto|27 de abril|veintisiete/,'Playa Lagarto'],[/potrero|penca/,'Potrero'],[/flamingo|conchal|brasilito/,'Flamingo / Conchal'],[/coco|ocotal/,'Playas del Coco'],[/huacas|grande|negra|cartagena|santa cruz|nicoya|catalina|samara/,'Santa Cruz / Nicoya / Playa Grande'],[/paquera|turrubares|heredia/,'Paquera / Turrubares / Heredia']]; for(var i=0;i<M.length;i++) if(M[i][0].test(l)) return M[i][1]; return 'Guanacaste'}
   function zone(l){l=(l||'').toLowerCase(); if(/tamarindo|villareal|pinilla|avellanas|linderos|loma verde|santa rosa|huacas|langosta|grande|negra|garita|catalina|villa real/.test(l)) return 'tam'; if(/potrero|flamingo|conchal|coco|brasilito|penca/.test(l)) return 'north'; if(/lagarto|santa cruz|cartagena|nicoya|27 de abril|veintisiete|liberia|san pedro|san francisco|montaña|robles|ranchos/.test(l)) return 'inland'; return 'other'}
   var ZN={tam:['Tamarindo et alentours','Tamarindo area','Tamarindo y alrededores'],north:['Potrero, Flamingo, Coco','Potrero, Flamingo, Coco','Potrero, Flamingo, Coco'],inland:['Playa Lagarto, Santa Cruz, intérieur','Playa Lagarto, Santa Cruz, inland','Playa Lagarto, Santa Cruz, interior'],other:['Autres régions','Other regions','Otras regiones']};
   var KN={house:['Maisons / villas','Houses / villas','Casas / villas'],condo:['Condos / appartements','Condos / apartments','Condominios / apartamentos'],lot:['Terrains / fermes','Lots / farms','Terrenos / fincas'],invest:['Investissement / commerce','Investment / commercial','Inversión / comercio']};
@@ -727,18 +728,22 @@ footer .cp{font-size:14px;color:var(--soft);margin-top:22px}
   function sfBuild(){
     var rent=flt==='rent';
     fill('fk',T('Type de bien','Property type','Tipo de propiedad'),Object.keys(KN).map(function(k){return [k,li(KN[k])]}));
-    fill('fz',T('Zone','Area','Zona'),Object.keys(ZN).map(function(k){return [k,li(ZN[k])]}));
+    var cc={}; FEAT.forEach(function(x){ if(flt==='all'||x.t===flt){var c=city(x.l); cc[c]=(cc[c]||0)+1} }); cc['Potrero']=(cc['Potrero']||0)+(flt==='rent'?0:1);
+    fill('fz',T('Ville / secteur','City / area','Ciudad / zona'),Object.keys(cc).sort(function(a,b){return cc[b]-cc[a]}).map(function(c){return [c,c+' ('+cc[c]+')']}));
+    fill('fa',T('Salles de bain min.','Min. bathrooms','Baños mín.'),[1,2,3,4].map(function(n){return [n,n+'+']}));
+    fill('fs',T('Trier par','Sort by','Ordenar'),[['pa',T('Prix croissant','Price: low to high','Precio: menor a mayor')],['pd',T('Prix décroissant','Price: high to low','Precio: mayor a menor')]]);
     var pr=rent?[500,1000,1500,2500,4500]:[100000,250000,500000,1000000,3000000]; fill('fp',T('Prix max','Max price','Precio máx.'),pr.map(function(p){return [p,'≤ '+money(p,cur)+(rent?(cur==='fr'?' / mois':cur==='es'?' / mes':' / mo'):'')]}));
     fill('fb',T('Chambres min.','Min. bedrooms','Hab. mín.'),[1,2,3,4,5].map(function(n){return [n,n+'+']}));
     $('fr').textContent=T('Réinitialiser','Reset','Restablecer');
   }
-  function sfOK(x){return (!SF.k||x.k===SF.k)&&(!SF.z||zone(x.l)===SF.z)&&(!SF.p||x.p<=+SF.p)&&(!SF.b||(x.b||0)>=+SF.b)}
-  ['fk','fz','fp','fb'].forEach(function(id,i){$(id).onchange=function(){SF['kzpb'[i]]=this.value; window.__lim=12; renderList()}});
-  $('fr').onclick=function(){SF={k:'',z:'',p:'',b:''}; ['fk','fz','fp','fb'].forEach(function(id){$(id).value=''}); window.__lim=12; renderList()};
+  function sfOK(x){return (!SF.k||x.k===SF.k)&&(!SF.z||city(x.l)===SF.z)&&(!SF.p||x.p<=+SF.p)&&(!SF.b||(x.b||0)>=+SF.b)&&(!SF.a||(x.ba||0)>=+SF.a)}
+  ['fk','fz','fp','fb','fa','fs'].forEach(function(id,i){$(id).onchange=function(){SF['kzpbas'[i]]=this.value; window.__lim=12; renderList()}});
+  $('fr').onclick=function(){SF={k:'',z:'',p:'',b:'',a:'',s:''}; ['fk','fz','fp','fb','fa','fs'].forEach(function(id){$(id).value=''}); window.__lim=12; renderList()};
   function renderList(){
     var l=cur, g=$('grid'), old=g.querySelectorAll('.card.d'); old.forEach(function(e){e.remove()});
     var shown=0, LIM=window.__lim||12, tot=0; sfBuild(); FEAT.forEach(function(x){ if((flt==='all'||x.t===flt)&&sfOK(x)) tot++ });
-    FEAT.forEach(function(x){
+    var L=FEAT.slice(); if(SF.s) L.sort(function(a,b){return SF.s==='pa'?a.p-b.p:b.p-a.p});
+    L.forEach(function(x){
       if(flt!=='all'&&x.t!==flt) return;
       if(!sfOK(x)) return;
       if(shown>=LIM) return; shown++;
@@ -774,7 +779,7 @@ footer .cp{font-size:14px;color:var(--soft);margin-top:22px}
     mb.hidden=(shown>=tot); mb.textContent=T('Voir plus d’annonces','Show more listings','Ver más propiedades')+' ('+(tot-shown)+')';
   }
   document.querySelectorAll('.filters button').forEach(function(b){
-    b.onclick=function(){flt=b.getAttribute('data-f'); window.__lim=12; SF.p=''; $('fp').value=''; document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b)}); renderList()};
+    b.onclick=function(){flt=b.getAttribute('data-f'); window.__lim=12; SF.p=''; $('fp').value=''; SF.z=''; $('fz').value=''; document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b)}); renderList()};
   });
 
   var st=document.documentElement.getAttribute('data-l')||'fr';
