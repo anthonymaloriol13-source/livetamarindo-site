@@ -1,6 +1,6 @@
 # Anthony Maloriol – Real estate advisor, Tamarindo, Guanacaste, Costa Rica
 
-> Anthony Maloriol is a trilingual (French, English, Spanish) real estate advisor based in Tamarindo/Villareal, Guanacaste, Costa Rica, working in collaboration with High Grade Real Estate. He helps international buyers, expats, retirees and investors buy, sell or rent property on the Guanacaste Pacific coast (Tamarindo, Villareal, Playa Grande, Flamingo, Potrero, Brasilito, Cartagena, Playa Lagarto, Paquera and more). This site lists about 80 properties for sale and for rent with photos, prices and details, in English, French and Spanish.
+> Anthony Maloriol is a trilingual (French, English, Spanish) real estate advisor based in Tamarindo/Villareal, Guanacaste, Costa Rica, working in collaboration with High Grade Real Estate. He helps international buyers, expats, retirees and investors buy, sell or rent property on the Guanacaste Pacific coast (Tamarindo, Villareal, Playa Grande, Flamingo, Potrero, Brasilito, Cartagena, Playa Lagarto, Paquera and more). This site lists about 90 properties for sale and for rent with photos, prices and details, in English, French and Spanish.
 
 ## Contact
 - Email: anthonyhighgrade@outlook.com
@@ -109,6 +109,15 @@
 ## Properties for rent
 - [2-Bedroom Furnished House](https://livetamarindo.com/listings/2-bedroom-furnished-house-rent/): Villareal, Santa Cruz, $1,200/month (2 bed, 1 bath)
 - [1-Bedroom Apartment](https://livetamarindo.com/listings/1-bedroom-apartment-rent/): Villareal, Santa Cruz, $400/month (1 bed, 1 bath)
+- [Casa Carlayna, Potrero](https://livetamarindo.com/listings/casa-carlayna-potrero-rent/): Potrero, Guanacaste, $3,000/month (3 bed, 3 bath)
+- [Casa Fenix, Potrero](https://livetamarindo.com/listings/casa-fenix-potrero-rent/): Potrero, Guanacaste, $3,000/month (3 bed, 3 bath)
+- [Casa Feliz, Finca Arwen](https://livetamarindo.com/listings/casa-feliz-finca-arwen-rent/): Villareal, Finca Arwen, $2,000/month (3 bed, 2 bath)
+- [1-Bedroom Apartment, Linderos](https://livetamarindo.com/listings/1-bedroom-apartment-linderos-rent/): Linderos, Tamarindo, $700/month (1 bed, 1 bath)
+- [Commercial Space, Coronado](https://livetamarindo.com/listings/commercial-space-coronado-rent/): Coronado, San José, $500/month
+- [3-Bedroom House with Pool, Loma Verde](https://livetamarindo.com/listings/3-bedroom-house-with-pool-loma-verde-rent/): Loma Verde, Santa Rosa, $1,800/month (3 bed, 2 bath, 150 m2 built)
+- [2-Bedroom House with Pool, Villareal](https://livetamarindo.com/listings/2-bedroom-house-with-pool-villareal-rent/): Villareal, $1,000/month (2 bed, 1 bath)
+- [Finca Arwen 2-Bedroom Apartment](https://livetamarindo.com/listings/finca-arwen-2-bedroom-apartment-rent/): Villareal, Finca Arwen, $1,250/month (2 bed, 1 bath)
+- [Finca Arwen Studio](https://livetamarindo.com/listings/finca-arwen-studio-rent/): Villareal, Finca Arwen, $750/month (1 bed, 1 bath)
 - [House #1, Vistas de Tamarindo](https://livetamarindo.com/listings/house-1-vistas-de-tamarindo-rent/): Villareal, $1,600/month (3 bed, 2 bath)
 - [Spacious Tropical Home](https://livetamarindo.com/listings/spacious-tropical-home-rent/): San José de Pinilla, Tamarindo, $2,500/month (6 bed, 3 bath)
 - [Casa Crucero Verde, 4-bedroom villa](https://livetamarindo.com/listings/casa-crucero-verde-4-bedroom-villa-rent/): Tamarindo, $4,500/month (4 bed)
