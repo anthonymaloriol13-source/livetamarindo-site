@@ -729,7 +729,7 @@ footer .cp{font-size:14px;color:var(--soft);margin-top:22px}
     add('h3','font-size:clamp(24px,4.5vw,34px);margin:14px 0 6px',n);
     if(loc) add('div','font:300 14px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--soft)',loc);
     if(spec) add('div','font:300 15px var(--sans);text-transform:uppercase;letter-spacing:.04em;margin-top:10px',spec);
-    if(urls.some(function(u){return u.indexOf('/img/stock-')===0})) add('p','font:300 12px var(--sans);color:var(--soft);margin:8px 0 0',T('Certaines photos sont des images d’illustration libres de droits ; les photos du bien sont disponibles sur demande.','Some photos are royalty-free illustration images; photos of the property are available on request.','Algunas fotos son imágenes de ilustración libres de derechos; las fotos de la propiedad están disponibles a petición.'));
+    if(urls.some(function(u){return u.indexOf('/img/'+'stock'+'-')===0})) add('p','font:300 12px var(--sans);color:var(--soft);margin:8px 0 0',T('Certaines photos sont des images d’illustration libres de droits ; les photos du bien sont disponibles sur demande.','Some photos are royalty-free illustration images; photos of the property are available on request.','Algunas fotos son imágenes de ilustración libres de derechos; las fotos de la propiedad están disponibles a petición.'));
     var dd=DET[slug];
     if(dd){
       var li_=cur==='fr'?0:cur==='es'?2:1, fx=null; FEAT.forEach(function(q){if(q.u===slug)fx=q});
