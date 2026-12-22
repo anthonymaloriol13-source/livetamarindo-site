@@ -800,7 +800,7 @@ footer .soc{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:1
   function renderList(){
     var l=cur, g=$('grid'), old=g.querySelectorAll('.card.d'); old.forEach(function(e){e.remove()});
     var shown=0, LIM=window.__lim||12, tot=0; sfBuild(); FEAT.forEach(function(x){ if((flt==='all'||x.t===flt)&&sfOK(x)) tot++ });
-    var L=FEAT.slice(); if(SF.s) L.sort(function(a,b){return SF.s==='pa'?a.p-b.p:b.p-a.p});
+    var L=FEAT.slice(); if(SF.s) L.sort(function(a,b){return SF.s==='pa'?a.p-b.p:b.p-a.p}); else { var rk=function(x){var s=(x.l||'').toLowerCase(); if(s.indexOf('tamarindo')>-1) return 0; if(/villareal|villa real|loma verde|linderos|santa rosa|playa grande|langosta|vistas de tamarindo|pinilla/.test(s)) return 1; return 2}; L=L.map(function(x,i){return [x,i]}).sort(function(a,b){return rk(a[0])-rk(b[0])||a[1]-b[1]}).map(function(e){return e[0]}) }
     L.forEach(function(x){
       if(flt!=='all'&&x.t!==flt) return;
       if(!sfOK(x)) return;
