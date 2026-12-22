@@ -189,14 +189,16 @@ footer .soc{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:1
 .bio .who{margin-bottom:22px}
 .xm{display:none;position:relative;z-index:3;background:rgba(28,28,28,.72);color:#f3efe8;text-align:center;font:500 12px/1.4 Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:9px 14px}
 .xm b{color:#e8c872;font-weight:600;margin:0 6px}
-.xs{display:none;position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:1}
-.xs i{position:absolute;width:5px;height:5px;border-radius:50%;background:#f1d98f;box-shadow:0 0 10px 2px rgba(241,217,143,.55);opacity:0;animation:xt 4.5s ease-in-out infinite}
-@keyframes xt{0%,100%{opacity:0;transform:translateY(0) scale(.6)}50%{opacity:.85;transform:translateY(-14px) scale(1)}}
-@media (prefers-reduced-motion:reduce){.xs{display:none!important}}
+.xl{display:none;position:absolute;left:0;right:0;top:34px;height:64px;pointer-events:none;z-index:1;overflow:hidden}
+.xl svg{position:absolute;inset:0;width:100%;height:100%}
+.xl i{position:absolute;width:11px;height:15px;border-radius:50% 50% 55% 55%;margin-left:-5px;animation:xb 2.4s ease-in-out infinite}
+.xl i:before{content:"";position:absolute;left:2px;top:-5px;width:7px;height:6px;background:#3a3a3a;border-radius:1px}
+@keyframes xb{0%,100%{opacity:1;filter:brightness(1.25)}50%{opacity:.35;filter:brightness(.8)}}
+@media (prefers-reduced-motion:reduce){.xl i{animation:none}}
 .hero{position:relative}.hero .in{position:relative;z-index:2}
 </style>
 <div class="hero">
-<div class="xm" id="xm" data-fr="Joyeux Noël et bonnes fêtes de la part de Live Tamarindo" data-en="Merry Christmas and happy holidays from Live Tamarindo">Merry Christmas and happy holidays from Live Tamarindo</div><div class="xs" id="xs" aria-hidden="true"><i style="left:45%;top:27%;animation-delay:1.8s;animation-duration:3.7s"></i><i style="left:72%;top:20%;animation-delay:1.6s;animation-duration:3.7s"></i><i style="left:68%;top:35%;animation-delay:0.2s;animation-duration:4.6s"></i><i style="left:12%;top:38%;animation-delay:0.4s;animation-duration:4.6s"></i><i style="left:76%;top:23%;animation-delay:4.3s;animation-duration:5.1s"></i><i style="left:78%;top:15%;animation-delay:2.6s;animation-duration:4.6s"></i><i style="left:32%;top:13%;animation-delay:2.5s;animation-duration:3.9s"></i><i style="left:57%;top:26%;animation-delay:2.4s;animation-duration:5.0s"></i><i style="left:75%;top:31%;animation-delay:0.5s;animation-duration:5.0s"></i><i style="left:28%;top:55%;animation-delay:0.4s;animation-duration:5.3s"></i><i style="left:76%;top:15%;animation-delay:2.8s;animation-duration:4.8s"></i><i style="left:72%;top:62%;animation-delay:3.5s;animation-duration:4.7s"></i><i style="left:62%;top:54%;animation-delay:1.3s;animation-duration:5.5s"></i><i style="left:93%;top:39%;animation-delay:0.4s;animation-duration:4.3s"></i><i style="left:67%;top:51%;animation-delay:3.3s;animation-duration:4.3s"></i><i style="left:13%;top:23%;animation-delay:2.3s;animation-duration:4.0s"></i></div>
+<div class="xm" id="xm" data-fr="Joyeux Noël et bonnes fêtes de la part de Live Tamarindo" data-en="Merry Christmas and happy holidays from Live Tamarindo">Merry Christmas and happy holidays from Live Tamarindo</div><div class="xl" id="xl" aria-hidden="true"></div>
 
   <div class="in">
     <div class="bar">
@@ -503,7 +505,7 @@ footer .soc{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:1
 
 <a class="fab" id="fab" href="https://wa.me/50670499222" data-fr="Parlons-en" data-en="Let's connect">Let's connect</a>
 
-<script>(function(){try{var d=new Date();if(d>=new Date(2026,11,15)&&d<new Date(2027,0,7)){document.getElementById("xm").style.display="block";if(!matchMedia("(prefers-reduced-motion:reduce)").matches)document.getElementById("xs").style.display="block"}}catch(e){}})()</script>
+<script>(function(){try{var d=new Date();if(!(d>=new Date(2026,11,15)&&d<new Date(2027,0,7)))return;document.getElementById("xm").style.display="block";var L=document.getElementById("xl");L.style.display="block";var C=["#c40000","#f1c453","#f6f0e4","#1e7a3c"];function build(){var w=L.clientWidth,step=Math.max(34,Math.round(w/22)),n=Math.ceil(w/step)+1,sag=14,p="M0 6",h="";for(var k=0;k<n;k++){var x0=k*step,x1=(k+1)*step;p+=" Q"+((x0+x1)/2)+" "+(6+sag*2)+" "+x1+" 6";var bx=x0+step/2,by=6+sag+2;h+='<i style="left:'+bx+'px;top:'+by+'px;background:'+C[k%4]+';box-shadow:0 0 12px 3px '+C[k%4]+'88;animation-delay:'+((k%4)*0.6)+'s"></i>'}L.innerHTML='<svg><path d="'+p+'" fill="none" stroke="#2a2a2a" stroke-width="2"/></svg>'+h}build();addEventListener("resize",build)}catch(e){}})()</script>
 <script>
 (function(){
   var cur='fr';
