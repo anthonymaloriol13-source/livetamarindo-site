@@ -195,10 +195,15 @@ footer .soc{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:1
 .xl i:before{content:"";position:absolute;left:2px;top:-5px;width:7px;height:6px;background:#3a3a3a;border-radius:1px}
 @keyframes xb{0%,100%{opacity:1;filter:brightness(1.25)}50%{opacity:.35;filter:brightness(.8)}}
 @media (prefers-reduced-motion:reduce){.xl i{animation:none}}
+.xr{display:none;position:absolute;left:0;top:96px;z-index:1;pointer-events:none;animation:xr 34s linear infinite;will-change:transform}
+.xr svg{display:block;animation:xbob 2.2s ease-in-out infinite;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
+@keyframes xr{0%{transform:translate(-260px,14px)}38%{transform:translate(calc(100vw + 20px),-22px)}100%{transform:translate(calc(100vw + 20px),-22px)}}
+@keyframes xbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media (prefers-reduced-motion:reduce){.xr{display:none!important}}
 .hero{position:relative}.hero .in{position:relative;z-index:2}
 </style>
 <div class="hero">
-<div class="xm" id="xm" data-fr="Joyeux Noël et bonnes fêtes de la part de Live Tamarindo" data-en="Merry Christmas and happy holidays from Live Tamarindo">Merry Christmas and happy holidays from Live Tamarindo</div><div class="xl" id="xl" aria-hidden="true"></div>
+<div class="xm" id="xm" data-fr="Joyeux Noël et bonnes fêtes de la part de Live Tamarindo" data-en="Merry Christmas and happy holidays from Live Tamarindo">Merry Christmas and happy holidays from Live Tamarindo</div><div class="xl" id="xl" aria-hidden="true"></div><div class="xr" id="xr" aria-hidden="true"><svg viewBox="0 0 230 70" width="230" height="70" fill="#f6f0e4"><defs><g id="xd"><ellipse cx="0" cy="0" rx="15" ry="6.5"/><path d="M10 -3 L19 -13 L23 -11 L15 1Z"/><ellipse cx="25" cy="-12" rx="5" ry="3" transform="rotate(25 25 -12)"/><path d="M22 -15 L20 -24 M20 -24 L16 -23 M20 -24 L22 -29 M24 -15 L27 -23 L31 -22" stroke="#f6f0e4" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M-10 4 L-23 12 M-6 5 L-16 15 M8 5 L19 10 M12 4 L25 6" stroke="#f6f0e4" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M-15 -2 L-21 -6 L-17 1Z"/></g></defs><path d="M48 31 Q92 22 126 30 M95 30 Q130 26 176 28" stroke="#f1d98f" stroke-width="1" fill="none"/><use href="#xd" x="138" y="34"/><use href="#xd" x="190" y="30"/><circle cx="219.5" cy="18" r="1.9" fill="#c40000"/><path d="M5 40 Q2 29 12 27 Q10 36 15 41Z"/><path d="M5 41 Q5 52 16 52 L74 52 Q86 52 90 38 L83 38 Q80 45 72 45 L18 45 Q12 45 12 38Z"/><path d="M3 58 Q44 62 92 56 Q99 54 96 47" stroke="#f1d98f" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="24" cy="40" r="9" fill="#f1c453"/><ellipse cx="46" cy="36" rx="10" ry="10" fill="#c40000"/><circle cx="46" cy="22" r="5.5"/><path d="M41 24 Q46 33 51 24Z" fill="#fff"/><path d="M40.5 20 Q44 6 55 15 L51 20Z" fill="#c40000"/><circle cx="56" cy="15" r="2.6" fill="#fff"/></svg></div>
 
   <div class="in">
     <div class="bar">
@@ -505,7 +510,7 @@ footer .soc{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:1
 
 <a class="fab" id="fab" href="https://wa.me/50670499222" data-fr="Parlons-en" data-en="Let's connect">Hablemos</a>
 
-<script>(function(){try{var d=new Date();if(!(d>=new Date(2026,11,15)&&d<new Date(2027,0,7)))return;document.getElementById("xm").style.display="block";var L=document.getElementById("xl");L.style.display="block";var C=["#c40000","#f1c453","#f6f0e4","#1e7a3c"];function build(){var w=L.clientWidth,step=Math.max(34,Math.round(w/22)),n=Math.ceil(w/step)+1,sag=14,p="M0 6",h="";for(var k=0;k<n;k++){var x0=k*step,x1=(k+1)*step;p+=" Q"+((x0+x1)/2)+" "+(6+sag*2)+" "+x1+" 6";var bx=x0+step/2,by=6+sag+2;h+='<i style="left:'+bx+'px;top:'+by+'px;background:'+C[k%4]+';box-shadow:0 0 12px 3px '+C[k%4]+'88;animation-delay:'+((k%4)*0.6)+'s"></i>'}L.innerHTML='<svg><path d="'+p+'" fill="none" stroke="#2a2a2a" stroke-width="2"/></svg>'+h}build();addEventListener("resize",build)}catch(e){}})()</script>
+<script>(function(){try{var d=new Date();if(!(d>=new Date(2026,11,15)&&d<new Date(2027,0,7)))return;document.getElementById("xm").style.display="block";var L=document.getElementById("xl");L.style.display="block";if(!matchMedia("(prefers-reduced-motion:reduce)").matches)document.getElementById("xr").style.display="block";var C=["#c40000","#f1c453","#f6f0e4","#1e7a3c"];function build(){var w=L.clientWidth,step=Math.max(34,Math.round(w/22)),n=Math.ceil(w/step)+1,sag=14,p="M0 6",h="";for(var k=0;k<n;k++){var x0=k*step,x1=(k+1)*step;p+=" Q"+((x0+x1)/2)+" "+(6+sag*2)+" "+x1+" 6";var bx=x0+step/2,by=6+sag+2;h+='<i style="left:'+bx+'px;top:'+by+'px;background:'+C[k%4]+';box-shadow:0 0 12px 3px '+C[k%4]+'88;animation-delay:'+((k%4)*0.6)+'s"></i>'}L.innerHTML='<svg><path d="'+p+'" fill="none" stroke="#2a2a2a" stroke-width="2"/></svg>'+h}build();addEventListener("resize",build)}catch(e){}})()</script>
 <script>
 (function(){
   var cur='fr';
