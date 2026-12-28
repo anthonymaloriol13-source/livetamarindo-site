@@ -163,10 +163,10 @@ footer .soc{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:1
 .fab{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;background:var(--accent);color:var(--white);font:500 13px var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:17px 34px;border-radius:999px;text-decoration:none;box-shadow:0 8px 26px rgba(0,0,0,.28);white-space:nowrap}
 
 /* MENU */
-.menu{position:fixed;inset:0;background:var(--char);color:var(--white);z-index:60;padding:calc(30px + env(safe-area-inset-top,0px)) max(24px,env(safe-area-inset-left,0px)) 30px;display:flex;flex-direction:column;gap:6px}
+.menu{position:fixed;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;background:var(--char);color:var(--white);z-index:60;padding:calc(30px + env(safe-area-inset-top,0px)) max(24px,env(safe-area-inset-left,0px)) 30px;display:flex;flex-direction:column;gap:6px}
 .menu[hidden],.det[hidden]{display:none!important}
 .menu .x{align-self:flex-end;width:52px;height:52px;border-radius:50%;border:0;background:var(--accent);color:var(--white);font-size:26px;cursor:pointer;line-height:1}
-.menu a{font:400 clamp(34px,8vw,52px) var(--serif);text-transform:uppercase;text-decoration:none;letter-spacing:.04em;padding-block:8px;border-bottom:1px solid #565757}
+.menu a{flex:none;font:400 clamp(34px,8vw,52px) var(--serif);text-transform:uppercase;text-decoration:none;letter-spacing:.04em;padding-block:8px;border-bottom:1px solid #565757}
 
 @media (max-width:820px){
   section{padding-block:60px}
