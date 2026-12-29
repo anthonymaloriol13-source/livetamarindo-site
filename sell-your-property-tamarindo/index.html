@@ -18,6 +18,24 @@ details{border-bottom:1px solid var(--rule);padding:12px 0}summary{cursor:pointe
 nav.areas{border-top:1px solid var(--rule);padding:22px 0;font-size:14px}nav.areas a{margin-right:14px;display:inline-block}
 footer{background:var(--char);color:#cfcfcf;padding:22px 20px;font-size:13px;text-align:center}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin:14px 0}.card{background:#e3e0dc;text-decoration:none;color:#1c1c1c;display:flex;flex-direction:column}.card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}.card .ph{aspect-ratio:4/3;background:#2e2f2f}.card div.b{padding:12px 14px}.card b{display:block;font-size:20px;font-family:'Cormorant Garamond','Times New Roman',serif}.card span{display:block;font-size:13px;color:#5a5a5a}.card .n{font-weight:600;color:#1c1c1c;font-size:14px;margin-top:4px}header{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}header span a{margin-left:12px;font-size:12px}
+.bhero{text-align:center}
+.bhero img{height:clamp(420px,70vh,640px)}
+.bhero::after{background:linear-gradient(to top,rgba(20,21,21,.6) 0%,rgba(20,21,21,.28) 50%,rgba(20,21,21,.55) 100%)}
+.bhero .in{top:0;display:flex;flex-direction:column;align-items:center;justify-content:center;max-width:900px;padding:60px 20px 20px}
+.bhero .crumbs{display:none}
+.bhero h1{font-weight:500;text-transform:uppercase;letter-spacing:.02em;font-size:clamp(30px,5.6vw,56px);line-height:1.06;margin:0 0 18px}
+.bhero .meta{font-size:13px;letter-spacing:.08em}
+.btn{border-radius:999px;background:var(--accent);padding:15px 32px;letter-spacing:.14em;margin:6px 5px;border:1px solid var(--accent)}
+.btn.alt{background:transparent;color:var(--char);border-color:var(--char)}
+.band{position:relative;color:#fff;text-align:center;overflow:hidden;margin:46px 0}
+.band img{display:block;width:100%;height:clamp(340px,50vw,460px);object-fit:cover}
+.band::after{content:"";position:absolute;inset:0;background:rgba(20,21,21,.58)}
+.band .in{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px}
+.band p{margin:0 0 6px;font-family:'Cormorant Garamond','Times New Roman',serif;font-size:clamp(28px,5vw,46px);text-transform:uppercase;line-height:1.1;max-width:720px}
+.band .btn.alt{background:transparent;color:#fff;border-color:#fff}
+.band .btn{margin-top:18px}
+.idx .card{border-radius:0}
+h2::before{display:none}h2{padding-top:0;margin-top:34px}
 
 .bhero{position:relative;background:#2e2f2f;color:#fff;overflow:hidden}
 .bhero img{display:block;width:100%;height:clamp(320px,46vw,470px);object-fit:cover}
