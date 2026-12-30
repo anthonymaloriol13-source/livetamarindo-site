@@ -477,14 +477,9 @@ footer .soc{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:1
   $('b-fr').onclick=function(){apply('fr')}; $('b-en').onclick=function(){apply('en')}; $('b-es').onclick=function(){apply('es')};
 
   /* images shared from the gallery */
-  var first=document.querySelector('#gal .slide');
-  document.querySelectorAll('[data-from]').forEach(function(i){i.src=first.src});
+    document.querySelectorAll('[data-from]').forEach(function(i){i.src='/img/hero-aerial.jpg'});
   var bn=document.querySelector('[data-bg]'); if(bn) bn.style.backgroundImage='url("/img/banner-listings.jpg")';
 
-  /* gallery */
-  var sl=document.querySelectorAll('#gal .slide'), k=0;
-  function show(n){k=(n+sl.length)%sl.length; sl.forEach(function(s,i){s.classList.toggle('on',i===k)}); $('cnt').textContent=(k+1)+' / '+sl.length}
-  $('prev').onclick=function(){show(k-1)}; $('next').onclick=function(){show(k+1)};
 
   /* menu */
   var mn=$('menu');
